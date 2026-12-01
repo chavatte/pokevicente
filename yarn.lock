@@ -1164,12 +1164,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/android@npm:^8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/android@npm:8.6.3"
+"@capacitor/android@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor/android@npm:9.0.0"
   peerDependencies:
-    "@capacitor/core": ^8.6.0
-  checksum: 10c0/ea71544237cfbaa29a010234bbae8444ae8016055ea6674176eb11336cded64d1789e6c31bdf13c72758923b70cd349d5386e9e2594317c2d6a599ac9762a0a1
+    "@capacitor/core": ^9.0.0
+  checksum: 10c0/594af9684f3066f65a0fbca1dfbd832f2b262007b19006d7dbeacfc62414edd9dbe3bb3cd2a04dc0eb7ee73bac96b8f4639e198720349eff36217539e71111a6
   languageName: node
   linkType: hard
 
@@ -1195,13 +1195,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/cli@npm:^8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/cli@npm:8.6.3"
+"@capacitor/cli@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor/cli@npm:9.0.0"
   dependencies:
     "@ionic/cli-framework-output": "npm:^2.2.8"
     "@ionic/utils-subprocess": "npm:^3.0.1"
     "@ionic/utils-terminal": "npm:^2.3.5"
+    agent-cli-detector: "npm:^0.1.7"
     commander: "npm:^12.1.0"
     debug: "npm:^4.4.0"
     env-paths: "npm:^2.2.0"
@@ -1220,25 +1221,25 @@ __metadata:
   bin:
     cap: bin/capacitor
     capacitor: bin/capacitor
-  checksum: 10c0/db3e498b314ef78ba50438076cc2834ce39591062d80f949839d2e7a702ee6640b69a2d60f3431397c5d11822b4146d4a227d87613778cce8abacb3a57cab9ac
+  checksum: 10c0/3cf1e8b0dc5047ce8ffd3bac13a162381d69bb0f5f491b33a2732b2b779aa6bcea3fda9707995c87e161f86dff0f5af1d84b59cb00af27b61d424924f55ec800
   languageName: node
   linkType: hard
 
-"@capacitor/core@npm:^8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/core@npm:8.6.3"
+"@capacitor/core@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor/core@npm:9.0.0"
   dependencies:
     tslib: "npm:^2.1.0"
-  checksum: 10c0/e7e31d68b5a913d92a540728938999abd98d8a0a407259b2f20e1776815976ba83bdc33eca539601e43ec8feb27fc6b25c4b28c23cfd7637d9cd478cb3a629b4
+  checksum: 10c0/d92162e3da79ddfbd9ae525e49b43dbcd982aac4ffb27cc241783b89ed7a90c634139218862eb9c0b4c91678ccb4c25e10731b0fa8f1edcfa1cbf197a910ec07
   languageName: node
   linkType: hard
 
-"@capacitor/splash-screen@npm:^8.0.2":
-  version: 8.0.2
-  resolution: "@capacitor/splash-screen@npm:8.0.2"
+"@capacitor/splash-screen@npm:^9.0.2":
+  version: 9.0.2
+  resolution: "@capacitor/splash-screen@npm:9.0.2"
   peerDependencies:
-    "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/be89d7841bb826647ddccbc12fc289f93b171cb929769a9fbc8396886abc18b42251f0e73c2fb7d54a5a5d2d4060bceacec14ccfea83459e72fba892d8c19ea2
+    "@capacitor/core": ">=9.0.0"
+  checksum: 10c0/1c6b9a67151cb956008f355be37e886ccd47f4fcd1ff55b4b06e1236fc6cfec380067bfe0a1c0aa31d004607f31fdaa1b5c96b71314ac2766df90dcb6cfa905d
   languageName: node
   linkType: hard
 
@@ -1798,10 +1799,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.0.3":
-  version: 1.0.3
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.0.3"
-  checksum: 10c0/dc2eb2b9cffc8d4b22b0de8beb8ecdc903b7bef1cb094d83fe0a7e454f0c7e1a8bcb4a168f66299eb17e1620fdf3c8cdf69545d11933845a122a10393b86c40a
+"@isaacs/nonrecursive-glob-match@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
+  checksum: 10c0/89f8535f3d8147649360de992f58fba2b0e97b687e18cdc16c5b34a6c52afff4f474d05c5a0b6411708614f368cf19c41b037d3a1c6c6821e02aee967d888e98
   languageName: node
   linkType: hard
 
@@ -2938,6 +2939,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"agent-cli-detector@npm:^0.1.7":
+  version: 0.1.8
+  resolution: "agent-cli-detector@npm:0.1.8"
+  bin:
+    agent-cli-detector: dist/cli.js
+  checksum: 10c0/1d686317a6f18b1a2849b6da2bd881cebafc7304933019876b0a93686e29921f12f1aa41a4416360ab4a4615e59b370d39fd28501992106eff7e127aebe6853b
+  languageName: node
+  linkType: hard
+
 "ajv@npm:^6.14.0":
   version: 6.15.0
   resolution: "ajv@npm:6.15.0"
@@ -3371,13 +3381,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -4214,13 +4224,13 @@ __metadata:
   linkType: hard
 
 "glob@npm:^14.0.2":
-  version: 14.0.3
-  resolution: "glob@npm:14.0.3"
+  version: 14.0.7
+  resolution: "glob@npm:14.0.7"
   dependencies:
-    minimatch: "npm:^11.0.2"
+    minimatch: "npm:^11.0.5"
     minipass: "npm:^7.1.3"
     path-scurry: "npm:^3.0.0"
-  checksum: 10c0/762d4b6e2dc3648e7dbc7f7aa4264fe62cce85014d004c0d0690f9e64471d898ba828c69d2dcd449ac949908fdf02934a9d2c51e444a84171a8f4158a42ef496
+  checksum: 10c0/fc95b248627a46b1f142a82f1b95c23a3b38be60ffe788a8c08aa6b34edb730660b023df50e759d932a99970a70fe6546beb2ebd603e1d4daf2cfe36887474e9
   languageName: node
   linkType: hard
 
@@ -5053,12 +5063,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.1":
-  version: 11.0.4
-  resolution: "minimatch@npm:11.0.4"
+  version: 11.0.10
+  resolution: "minimatch@npm:11.0.10"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.0.3"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/e342a036ce841615715727957c644df8fb167137035e7ec380c5dbd637a47dd10ba33b2e25ff3a8dd01c6483624cdd1942de5bafb5f4a342b450343bb63e29dc
+  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
   languageName: node
   linkType: hard
 
@@ -5371,11 +5381,11 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "pokemon-game@workspace:."
   dependencies:
-    "@capacitor/android": "npm:^8.6.3"
+    "@capacitor/android": "npm:^9.0.0"
     "@capacitor/assets": "npm:^4.0.0"
-    "@capacitor/cli": "npm:^8.6.3"
-    "@capacitor/core": "npm:^8.6.3"
-    "@capacitor/splash-screen": "npm:^8.0.2"
+    "@capacitor/cli": "npm:^9.0.0"
+    "@capacitor/core": "npm:^9.0.0"
+    "@capacitor/splash-screen": "npm:^9.0.2"
     "@eslint/js": "npm:^10.0.1"
     "@tailwindcss/postcss": "npm:^4.3.5"
     "@types/node": "npm:^26.6.11"
@@ -6383,8 +6393,8 @@ __metadata:
   linkType: hard
 
 "terser@npm:^5.17.4":
-  version: 5.51.2
-  resolution: "terser@npm:5.51.2"
+  version: 5.51.4
+  resolution: "terser@npm:5.51.4"
   dependencies:
     "@jridgewell/source-map": "npm:^0.3.3"
     acorn: "npm:^8.15.0"
@@ -6392,7 +6402,7 @@ __metadata:
     source-map-support: "npm:~0.5.20"
   bin:
     terser: bin/terser
-  checksum: 10c0/e6dd3d9152ad51b5a990e55bf0647701278970193d2ce2359a401623e65827a27a1803f5d58593a1f0b5e10ff3fa316a8d014d4f88a28d98ea94fb69359aeae5
+  checksum: 10c0/eae8fe3d3c7f3f214df468141ce85f6e9be99d34ce21500e335bb48e432f323b15058be9142f04f030c749e6f3db159d6c05e060f88a164e057887716df47785
   languageName: node
   linkType: hard
 
